@@ -1,4 +1,4 @@
-Objeto que contiene los siguientes campos:
+Objeto que contiene los siguientes atributos con sus respectivos métodos set/get:
 *  Edificio.
 * Tipo de espacio;
 * Lista de los equipamientos que se buscan.
