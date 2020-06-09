@@ -1,0 +1,1 @@
+En esta carpeta se dispone de todos los objetos de transferencia de datos que se emplean entre los distintos componentes de la aplicación.
