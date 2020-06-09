@@ -1,5 +1,6 @@
- private String id;
-    private List<EquipamientoDTO> equipamiento;
-    private int capacidad;
-    private boolean reservable;
-    private String notas;
+Este objeto está compuesto por los atributos que se muestran y sus métodos get/set: 
+* Id del espacio;
+* Lista de equipamientos.
+* Capacidad.
+* Reservable (booleano que guarda la disponibilidad actual del espacio).
+* Notas.
